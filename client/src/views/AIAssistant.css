@@ -1,0 +1,39 @@
+.chat-bubble-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.ai-quick-actions {
+  display: flex;
+  gap: 8px;
+  padding: 0 24px;
+  flex-wrap: wrap;
+}
+
+.ai-quick-action-btn {
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  border-radius: 16px;
+}
+
+.ai-chat-input-area {
+  margin-top: 12px;
+}
+
+.ai-input-flex {
+  flex: 1;
+}
+
+.ai-submit-btn {
+  padding: 12px 16px;
+}
+
+.ai-assistant-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  height: 100%;
+}

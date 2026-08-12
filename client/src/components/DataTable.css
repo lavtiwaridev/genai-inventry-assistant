@@ -1,0 +1,25 @@
+.datatable-title {
+  margin-bottom: 0;
+}
+
+.datatable-actions-header {
+  width: 100px;
+  text-align: center;
+}
+
+.datatable-action-buttons {
+  justify-content: center;
+}
+
+.datatable-action-btn {
+  padding: 6px;
+}
+
+.datatable-empty-cell {
+  text-align: center;
+  padding: 32px;
+}
+
+.datatable-action-btn-danger {
+  color: var(--danger-color);
+}
